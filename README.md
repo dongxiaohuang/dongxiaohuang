@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dongxiaohuang.com"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-dongxiaohuang.com-1f6feb?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/dongxiao-huang-b2b835151"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Dongxiao_Huang-0A66C2?style=flat-square"></a>
-  <a href="https://dongxiaohuang.com/cv/"><img alt="CV" src="https://img.shields.io/badge/CV-dongxiaohuang.com%2Fcv-555555?style=flat-square"></a>
+  <a href="https://dongxiaohuang.com"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-dongxiaohuang.com-24292f?style=flat-square&labelColor=555555&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAzbDkgOGgtM3Y5aC00LjV2LTZoLTN2Nkg2di05SDN6Ii8%2BPC9zdmc%2B"></a>
+  <a href="https://www.linkedin.com/in/dongxiao-huang-b2b835151"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Dongxiao_Huang-24292f?style=flat-square&labelColor=555555&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjYuNSIgY3k9IjUuNSIgcj0iMS45Ii8%2BPHBhdGggZD0iTTUgOWgzdjExSDV6TTEwIDloMi45djEuNWMuNS0uOSAxLjctMS44IDMuNS0xLjggMy4xIDAgMy42IDIgMy42IDQuN1YyMGgtM3YtNS42YzAtMS4zLS4xLTIuOS0xLjgtMi45LTEuOCAwLTIuMiAxLjQtMi4yIDIuOFYyMGgtM3oiLz48L3N2Zz4%3D"></a>
+  <a href="https://dongxiaohuang.com/cv/"><img alt="CV" src="https://img.shields.io/badge/CV-dongxiaohuang.com%2Fcv-24292f?style=flat-square&labelColor=555555&logo=readdotcv&logoColor=white"></a>
 </p>
 
 ---
@@ -20,14 +20,14 @@ At Tencent I'm in the IEG Code Core Group and the Python Working Group of Tencen
 
 <table>
   <tr>
-    <td width="96" align="center"><a href="https://databrain-global.intlgame.com/"><img src="assets/databrain.png" width="64" alt="DataBrain logo"></a></td>
+    <td width="96" align="center"><a href="https://databrain-global.intlgame.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/databrain-white.png"><source media="(prefers-color-scheme: light)" srcset="assets/databrain-black.png"><img src="assets/databrain-black.png" width="56" alt="DataBrain logo"></picture></a></td>
     <td>
       <a href="https://databrain-global.intlgame.com/"><b>DataBrain</b></a><br>
       AI agent platform Tencent's global publishing teams use every day to ask questions about games data in plain English. I lead the agent, plus the market-intelligence and player-sentiment algorithms.
     </td>
   </tr>
   <tr>
-    <td width="96" align="center"><a href="https://gamewiki.intlgame.com/"><img src="assets/gamewiki.png" width="64" alt="GameWiki logo"></a></td>
+    <td width="96" align="center"><a href="https://gamewiki.intlgame.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gamewiki-white.png"><source media="(prefers-color-scheme: light)" srcset="assets/gamewiki-black.png"><img src="assets/gamewiki-black.png" width="56" alt="GameWiki logo"></picture></a></td>
     <td>
       <a href="https://gamewiki.intlgame.com/"><b>GameWiki</b></a><br>
       Knowledge base product for games: structured game knowledge that players, teams and agents can search and ask questions over.
@@ -46,7 +46,7 @@ Illustrated, hands-on explainers at [dongxiaohuang.com](https://dongxiaohuang.co
 
 ### Open source
 
-- [**UER-py**](https://github.com/dbiir/UER-py) [![UER-py stars](https://img.shields.io/github/stars/dbiir/UER-py?style=flat-square&label=stars)](https://github.com/dbiir/UER-py): open-source pre-training framework and model zoo in PyTorch. I added XLM-RoBERTa support and seq2seq tokenizer fixes.
-- [**TencentPretrain**](https://github.com/Tencent/TencentPretrain) [![TencentPretrain stars](https://img.shields.io/github/stars/Tencent/TencentPretrain?style=flat-square&label=stars)](https://github.com/Tencent/TencentPretrain): Tencent's continuation of UER-py, extended to multimodal pre-training.
+- [**UER-py**](https://github.com/dbiir/UER-py) [![UER-py stars](https://img.shields.io/github/stars/dbiir/UER-py?style=social&label=Stars)](https://github.com/dbiir/UER-py): open-source pre-training framework and model zoo in PyTorch. I added XLM-RoBERTa support and seq2seq tokenizer fixes.
+- [**TencentPretrain**](https://github.com/Tencent/TencentPretrain) [![TencentPretrain stars](https://img.shields.io/github/stars/Tencent/TencentPretrain?style=social&label=Stars)](https://github.com/Tencent/TencentPretrain): Tencent's continuation of UER-py, extended to multimodal pre-training.
 
 <sub>[Publications](https://dongxiaohuang.com/publications/) · [Blog](https://dongxiaohuang.com/blog/)</sub>
